@@ -1,4 +1,4 @@
-# Moussa El Hage
+# Moussa EL HAGE
 
 **Logistique et supply chain · Pilotage des opérations · Solutions numériques avec l’IA**  
 Abidjan, Côte d’Ivoire
